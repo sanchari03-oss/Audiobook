@@ -1,10 +1,13 @@
-const CACHE_NAME = 'ssk-player-gh-v6';
+const CACHE_NAME = 'ssk-player-gh-v7';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './books.json'
+  './books.json',
+  './apple-touch-icon.png',
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {
