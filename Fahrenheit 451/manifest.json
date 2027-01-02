@@ -1,0 +1,18 @@
+{
+  "id": "fahrenheit-451",
+  "title": "Fahrenheit 451",
+  "author": "Audiobook",
+  "cover_url": "Fahrenheit%20451/cover.jpg",
+  "cover_version": "1798906323",
+  "total_tracks": 1,
+  "total_duration": 0.0,
+  "chapters": [
+    {
+      "index": 0,
+      "name": "Fahrenheit 451",
+      "file_size": 219676672,
+      "duration": 0.0,
+      "stream_url": "Fahrenheit%20451/01%20-%20Fahrenheit%20451.mp3"
+    }
+  ]
+}
