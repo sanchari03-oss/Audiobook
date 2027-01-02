@@ -3894,6 +3894,8 @@
               existing.has_manifest = false;
               existing.manifest_url = null;
               existing.chapters = [];
+              existing.isDownloaded = false;
+              await dbDeleteBlobsForBook(existing.id);
               changed = true;
             }
             // Handle status changes (Preserve 'finished' status across server sync)

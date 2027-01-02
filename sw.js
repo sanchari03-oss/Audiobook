@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ssk-player-gh-v7';
+const CACHE_NAME = 'ssk-player-gh-v8';
 
 const STATIC_ASSETS = [
   './',
