@@ -121,18 +121,6 @@
       "manifest_url": "The%2048%20Laws%20of%20Power/manifest.json"
     },
     {
-      "id": "the-invisible-man",
-      "title": "The Invisible Man",
-      "author": "Audiobook",
-      "cover_url": "The%20Invisible%20Man/cover.jpg",
-      "cover_version": "1791971922",
-      "total_tracks": 30,
-      "total_duration": 16062.7,
-      "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "The%20Invisible%20Man/manifest.json"
-    },
-    {
       "id": "the-invisible-man-manoj",
       "title": "The Invisible Man (Manoj)",
       "author": "Audiobook",
@@ -167,6 +155,18 @@
       "lastPlayedTimestamp": 0,
       "has_manifest": true,
       "manifest_url": "The%20Secret/manifest.json"
+    },
+    {
+      "id": "the-invisible-man",
+      "title": "The Invisible Man",
+      "author": "Audiobook",
+      "cover_url": "The%20Invisible%20Man/cover.jpg",
+      "cover_version": "1791971922",
+      "total_tracks": 0,
+      "total_duration": 16062.7,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": false,
+      "manifest_url": "The%20Invisible%20Man/manifest.json"
     },
     {
       "id": "animal-farm",
