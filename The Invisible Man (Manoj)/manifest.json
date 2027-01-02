@@ -1,0 +1,88 @@
+{
+  "id": "the-invisible-man-manoj",
+  "title": "The Invisible Man (Manoj)",
+  "author": "Audiobook",
+  "cover_url": "The%20Invisible%20Man%20%28Manoj%29/cover.jpg",
+  "cover_version": "1798905366",
+  "total_tracks": 11,
+  "total_duration": 7934.2,
+  "chapters": [
+    {
+      "index": 0,
+      "name": "Arrival of a Strange Man",
+      "file_size": 3072458,
+      "duration": 511.4,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/01%20-%20Arrival%20of%20a%20Strange%20Man.mp3"
+    },
+    {
+      "index": 1,
+      "name": "The Stranger is Interviewed",
+      "file_size": 3321657,
+      "duration": 552.8,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/02%20-%20The%20Stranger%20is%20Interviewed.mp3"
+    },
+    {
+      "index": 2,
+      "name": "The Stranger's Absurd Activities",
+      "file_size": 4129185,
+      "duration": 687.3,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/03%20-%20The%20Stranger%27s%20Absurd%20Activities.mp3"
+    },
+    {
+      "index": 3,
+      "name": "The Invisible Man Loses His Temper",
+      "file_size": 2889549,
+      "duration": 480.9,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/04%20-%20The%20Invisible%20Man%20Loses%20His%20Temper.mp3"
+    },
+    {
+      "index": 4,
+      "name": "Doctor Kemp's Visitor",
+      "file_size": 4058400,
+      "duration": 675.5,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/05%20-%20Doctor%20Kemp%27s%20Visitor.mp3"
+    },
+    {
+      "index": 5,
+      "name": "At the House in Great Portland Street",
+      "file_size": 6974141,
+      "duration": 1161.0,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/06%20-%20At%20the%20House%20in%20Great%20Portland%20Street.mp3"
+    },
+    {
+      "index": 6,
+      "name": "In Oxford Street",
+      "file_size": 4137962,
+      "duration": 688.8,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/07%20-%20In%20Oxford%20Street.mp3"
+    },
+    {
+      "index": 7,
+      "name": "The Hunting of the Invisible Man",
+      "file_size": 1571927,
+      "duration": 261.5,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/08%20-%20The%20Hunting%20of%20the%20Invisible%20Man.mp3"
+    },
+    {
+      "index": 8,
+      "name": "The Murder of Wicksteed",
+      "file_size": 3038727,
+      "duration": 505.8,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/09%20-%20The%20Murder%20of%20Wicksteed.mp3"
+    },
+    {
+      "index": 9,
+      "name": "The Siege of Kemp's House",
+      "file_size": 6366439,
+      "duration": 1059.8,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/10%20-%20The%20Siege%20of%20Kemp%27s%20House.mp3"
+    },
+    {
+      "index": 10,
+      "name": "The Hunter Hunted",
+      "file_size": 8105924,
+      "duration": 1349.4,
+      "stream_url": "The%20Invisible%20Man%20%28Manoj%29/11%20-%20The%20Hunter%20Hunted.mp3"
+    }
+  ]
+}

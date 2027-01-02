@@ -4,15 +4,71 @@
   "author": "Audiobook",
   "cover_url": "Slaughterhouse-Five/cover.jpg",
   "cover_version": "1798906322",
-  "total_tracks": 1,
-  "total_duration": 0.0,
+  "total_tracks": 9,
+  "total_duration": 21002.7,
   "chapters": [
     {
       "index": 0,
-      "name": "Slaughterhouse: Five",
-      "file_size": 73924608,
-      "duration": 0.0,
-      "stream_url": "Slaughterhouse-Five/01%20-%20Slaughterhouse-Five.mp3"
+      "name": "Slaughterhouse: Five (Part 1)",
+      "file_size": 24792439,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/01%20-%20Slaughterhouse-Five%20%28Part%201%29.mp3"
+    },
+    {
+      "index": 1,
+      "name": "Slaughterhouse: Five (Part 2)",
+      "file_size": 24725676,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/02%20-%20Slaughterhouse-Five%20%28Part%202%29.mp3"
+    },
+    {
+      "index": 2,
+      "name": "Slaughterhouse: Five (Part 3)",
+      "file_size": 25079478,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/03%20-%20Slaughterhouse-Five%20%28Part%203%29.mp3"
+    },
+    {
+      "index": 3,
+      "name": "Slaughterhouse: Five (Part 4)",
+      "file_size": 25188667,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/04%20-%20Slaughterhouse-Five%20%28Part%204%29.mp3"
+    },
+    {
+      "index": 4,
+      "name": "Slaughterhouse: Five (Part 5)",
+      "file_size": 25113255,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/05%20-%20Slaughterhouse-Five%20%28Part%205%29.mp3"
+    },
+    {
+      "index": 5,
+      "name": "Slaughterhouse: Five (Part 6)",
+      "file_size": 24898865,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/06%20-%20Slaughterhouse-Five%20%28Part%206%29.mp3"
+    },
+    {
+      "index": 6,
+      "name": "Slaughterhouse: Five (Part 7)",
+      "file_size": 24628451,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/07%20-%20Slaughterhouse-Five%20%28Part%207%29.mp3"
+    },
+    {
+      "index": 7,
+      "name": "Slaughterhouse: Five (Part 8)",
+      "file_size": 24393713,
+      "duration": 2400.0,
+      "stream_url": "Slaughterhouse-Five/08%20-%20Slaughterhouse-Five%20%28Part%208%29.mp3"
+    },
+    {
+      "index": 8,
+      "name": "Slaughterhouse: Five (Part 9)",
+      "file_size": 23415239,
+      "duration": 1802.7,
+      "stream_url": "Slaughterhouse-Five/09%20-%20Slaughterhouse-Five%20%28Part%209%29.mp3"
     }
   ]
 }

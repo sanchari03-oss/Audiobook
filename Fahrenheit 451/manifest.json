@@ -4,15 +4,64 @@
   "author": "Audiobook",
   "cover_url": "Fahrenheit%20451/cover.jpg",
   "cover_version": "1798906323",
-  "total_tracks": 1,
-  "total_duration": 0.0,
+  "total_tracks": 8,
+  "total_duration": 17222.4,
   "chapters": [
     {
       "index": 0,
-      "name": "Fahrenheit 451",
-      "file_size": 219676672,
-      "duration": 0.0,
-      "stream_url": "Fahrenheit%20451/01%20-%20Fahrenheit%20451.mp3"
+      "name": "Fahrenheit 451 (Part 1)",
+      "file_size": 32258235,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/01%20-%20Fahrenheit%20451%20%28Part%201%29.mp3"
+    },
+    {
+      "index": 1,
+      "name": "Fahrenheit 451 (Part 2)",
+      "file_size": 30320556,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/02%20-%20Fahrenheit%20451%20%28Part%202%29.mp3"
+    },
+    {
+      "index": 2,
+      "name": "Fahrenheit 451 (Part 3)",
+      "file_size": 29878706,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/03%20-%20Fahrenheit%20451%20%28Part%203%29.mp3"
+    },
+    {
+      "index": 3,
+      "name": "Fahrenheit 451 (Part 4)",
+      "file_size": 30303138,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/04%20-%20Fahrenheit%20451%20%28Part%204%29.mp3"
+    },
+    {
+      "index": 4,
+      "name": "Fahrenheit 451 (Part 5)",
+      "file_size": 31843461,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/05%20-%20Fahrenheit%20451%20%28Part%205%29.mp3"
+    },
+    {
+      "index": 5,
+      "name": "Fahrenheit 451 (Part 6)",
+      "file_size": 31513443,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/06%20-%20Fahrenheit%20451%20%28Part%206%29.mp3"
+    },
+    {
+      "index": 6,
+      "name": "Fahrenheit 451 (Part 7)",
+      "file_size": 30882885,
+      "duration": 2400.0,
+      "stream_url": "Fahrenheit%20451/07%20-%20Fahrenheit%20451%20%28Part%207%29.mp3"
+    },
+    {
+      "index": 7,
+      "name": "Fahrenheit 451 (Part 8)",
+      "file_size": 4761758,
+      "duration": 422.4,
+      "stream_url": "Fahrenheit%20451/08%20-%20Fahrenheit%20451%20%28Part%208%29.mp3"
     }
   ]
 }
