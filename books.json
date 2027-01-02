@@ -25,18 +25,6 @@
       "manifest_url": "A%20Thousand%20Splendid%20Suns/manifest.json"
     },
     {
-      "id": "animal-farm",
-      "title": "Animal Farm",
-      "author": "Audiobook",
-      "cover_url": "Animal%20Farm/cover.jpg",
-      "cover_version": "1790396856",
-      "total_tracks": 1,
-      "total_duration": 10403.7,
-      "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "Animal%20Farm/manifest.json"
-    },
-    {
       "id": "deception-point",
       "title": "Deception Point",
       "author": "Audiobook",
@@ -47,18 +35,6 @@
       "lastPlayedTimestamp": 0,
       "has_manifest": true,
       "manifest_url": "Deception%20Point/manifest.json"
-    },
-    {
-      "id": "digital-fortress",
-      "title": "Digital Fortress",
-      "author": "Audiobook",
-      "cover_url": "Digital%20Fortress/cover.jpg",
-      "cover_version": "1791696653",
-      "total_tracks": 128,
-      "total_duration": 39447.3,
-      "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "Digital%20Fortress/manifest.json"
     },
     {
       "id": "how-to-talk-to-anyone",
@@ -109,18 +85,6 @@
       "manifest_url": "Meinkampf%20-%20Audiobook/manifest.json"
     },
     {
-      "id": "misery",
-      "title": "Misery",
-      "author": "Audiobook",
-      "cover_url": "Misery/cover.jpg",
-      "cover_version": "1791971922",
-      "total_tracks": 102,
-      "total_duration": 35537.7,
-      "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "Misery/manifest.json"
-    },
-    {
       "id": "sapiens-a-brief-history-of-humankind",
       "title": "Sapiens A Brief History of Humankind",
       "author": "Audiobook",
@@ -169,18 +133,6 @@
       "manifest_url": "The%20Invisible%20Man/manifest.json"
     },
     {
-      "id": "the-pearl",
-      "title": "The Pearl",
-      "author": "Audiobook",
-      "cover_url": "The%20Pearl/cover.jpg",
-      "cover_version": "1794139990",
-      "total_tracks": 6,
-      "total_duration": 8563.4,
-      "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "The%20Pearl/manifest.json"
-    },
-    {
       "id": "the-power-of-your-subconscious-mind",
       "title": "The Power of Your Subconscious Mind",
       "author": "Audiobook",
@@ -205,16 +157,69 @@
       "manifest_url": "The%20Secret/manifest.json"
     },
     {
+      "id": "animal-farm",
+      "title": "Animal Farm",
+      "author": "Audiobook",
+      "cover_url": "Animal%20Farm/cover.jpg",
+      "cover_version": "1790396856",
+      "total_tracks": 0,
+      "total_duration": 10403.7,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
+    },
+    {
+      "id": "digital-fortress",
+      "title": "Digital Fortress",
+      "author": "Audiobook",
+      "cover_url": "Digital%20Fortress/cover.jpg",
+      "cover_version": "1791696653",
+      "total_tracks": 0,
+      "total_duration": 39447.3,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
+    },
+    {
+      "id": "misery",
+      "title": "Misery",
+      "author": "Audiobook",
+      "cover_url": "Misery/cover.jpg",
+      "cover_version": "1791971922",
+      "total_tracks": 0,
+      "total_duration": 35537.7,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
+    },
+    {
+      "id": "the-pearl",
+      "title": "The Pearl",
+      "author": "Audiobook",
+      "cover_url": "The%20Pearl/cover.jpg",
+      "cover_version": "1794139990",
+      "total_tracks": 0,
+      "total_duration": 8563.4,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
+    },
+    {
       "id": "the-silent-patient",
       "title": "The Silent Patient",
       "author": "Audiobook",
       "cover_url": "The%20Silent%20Patient/cover.jpg",
       "cover_version": "1791976316",
-      "total_tracks": 72,
+      "total_tracks": 0,
       "total_duration": 28391.8,
       "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "The%20Silent%20Patient/manifest.json"
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
     },
     {
       "id": "the-time-machine",
@@ -222,11 +227,12 @@
       "author": "Audiobook",
       "cover_url": "The%20Time%20Machine/cover.jpg",
       "cover_version": "1792219709",
-      "total_tracks": 13,
+      "total_tracks": 0,
       "total_duration": 10476.6,
       "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "The%20Time%20Machine/manifest.json"
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
     },
     {
       "id": "white-nights",
@@ -234,11 +240,12 @@
       "author": "Audiobook",
       "cover_url": "White%20Nights/cover.jpg",
       "cover_version": "1790864406",
-      "total_tracks": 1,
+      "total_tracks": 0,
       "total_duration": 10995.0,
       "lastPlayedTimestamp": 0,
-      "has_manifest": true,
-      "manifest_url": "White%20Nights/manifest.json"
+      "has_manifest": false,
+      "manifest_url": null,
+      "status": "finished"
     }
   ]
 }

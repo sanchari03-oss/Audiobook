@@ -1998,7 +1998,7 @@
       return count;
     }
 
-    async function removeOfflineFiles(book) {
+    async function removeOfflineFiles(book, silent = false) {
       if (!book) return;
       await dbDeleteBlobsForBook(book.id);
       downloadedBlobKeys = await dbGetAllBlobKeys();
@@ -2006,7 +2006,7 @@
       await dbSave(book);
       renderBooks();
       renderDrawer();
-      showToast("Offline audio files removed.");
+      if (!silent) showToast("Offline audio files removed.");
     }
 
     function syncWishlistBackup(specificBook = null) {
@@ -2072,7 +2072,10 @@
             }
           }
           if (!db) { res(); return; }
-          const tx = db.transaction("audioblobs", "readwrite");
+          const storeNames = db.objectStoreNames.contains("audio_slices")
+            ? ["audioblobs", "audio_slices"]
+            : ["audioblobs"];
+          const tx = db.transaction(storeNames, "readwrite");
           const store = tx.objectStore("audioblobs");
           const req = store.getAllKeys();
           req.onsuccess = () => {
@@ -2082,6 +2085,17 @@
               }
             });
           };
+          if (storeNames.includes("audio_slices")) {
+            const sliceStore = tx.objectStore("audio_slices");
+            const sliceReq = sliceStore.getAllKeys();
+            sliceReq.onsuccess = () => {
+              (sliceReq.result || []).forEach(k => {
+                if (typeof k === "string" && k.startsWith(prefix)) {
+                  sliceStore.delete(k);
+                }
+              });
+            };
+          }
           tx.oncomplete = () => res();
           tx.onerror = () => res();
         } catch (e) {
@@ -2446,7 +2460,7 @@
     /* Tab Counters */
     function updateCounts() {
       countListening.textContent = books.filter(b => b.status !== "wishlist" && b.status !== "finished" && (b.has_manifest || b.chapters?.length > 0 || b.total_tracks > 0)).length;
-      countWishlist.textContent = books.filter(b => b.status === "wishlist" || (!b.has_manifest && (!b.chapters || b.chapters.length === 0) && (!b.total_tracks || b.total_tracks === 0))).length;
+      countWishlist.textContent = books.filter(b => b.status !== "finished" && (b.status === "wishlist" || (!b.has_manifest && (!b.chapters || b.chapters.length === 0) && (!b.total_tracks || b.total_tracks === 0)))).length;
       countFinished.textContent = books.filter(b => b.status === "finished").length;
     }
 
@@ -2481,7 +2495,7 @@
 
       // Filtered Books
       const filtered = books.filter(b => {
-        if (currentTab === "wishlist") return b.status === "wishlist" || (!b.has_manifest && (!b.chapters || b.chapters.length === 0) && (!b.total_tracks || b.total_tracks === 0));
+        if (currentTab === "wishlist") return b.status !== "finished" && (b.status === "wishlist" || (!b.has_manifest && (!b.chapters || b.chapters.length === 0) && (!b.total_tracks || b.total_tracks === 0)));
         if (currentTab === "finished") return b.status === "finished";
         return b.status !== "wishlist" && b.status !== "finished";
       });
@@ -2493,7 +2507,7 @@
 
         const progress = getBookProgress(book);
         const isFinished = (book.status === "finished");
-        const isWishlist = (book.status === "wishlist" || (!book.has_manifest && (!book.chapters || book.chapters.length === 0)));
+        const isWishlist = (!isFinished) && (book.status === "wishlist" || (!book.has_manifest && (!book.chapters || book.chapters.length === 0)));
         const coverSrc = getCoverUrl(book);
         const totalTracksNum = book.chapters?.length || book.total_tracks || 0;
 
@@ -2576,9 +2590,11 @@
 
         // Tap Card to Open Full Player & Play
         card.onclick = async () => {
-          const isWish = (book.status === "wishlist" || (!book.has_manifest && (!book.chapters || book.chapters.length === 0)));
+          const isWish = (book.status !== "finished") && (book.status === "wishlist" || (!book.has_manifest && (!book.chapters || book.chapters.length === 0)));
           if (isWish) {
             showToast("Wishlist book: attach audio files to listen.");
+          } else if (book.status === "finished" && !book.has_manifest && (!book.chapters || book.chapters.length === 0)) {
+            showToast("Finished book — audio archived to save space.");
           } else {
             if (window.AudioEngine?.manifestManager && (!book.chapters || book.chapters.length === 0)) {
               await window.AudioEngine.manifestManager.ensureManifest(book);
@@ -3848,12 +3864,15 @@
           }
 
           const existing = books.find(b => b.id === sBook.id);
-          const isServerWishlist = sBook.status === 'wishlist' || (!sBook.has_manifest && (!sBook.chapters || sBook.chapters.length === 0));
+          const isServerFinished = sBook.status === 'finished' || getFinishedBookIds().has(sBook.id);
+          const isServerWishlist = !isServerFinished && (sBook.status === 'wishlist' || (!sBook.has_manifest && (!sBook.chapters || sBook.chapters.length === 0)));
           const sCover = sBook.cover || sBook.cover_url || null;
 
           if (!existing) {
-            const isFin = getFinishedBookIds().has(sBook.id);
-            sBook.status = isFin ? 'finished' : (isServerWishlist ? 'wishlist' : ((sBook.status && sBook.status !== 'ready') ? sBook.status : 'listening'));
+            sBook.status = isServerFinished ? 'finished' : (isServerWishlist ? 'wishlist' : ((sBook.status && sBook.status !== 'ready') ? sBook.status : 'listening'));
+            if (sBook.status === 'finished') {
+              markBookAsFinished(sBook.id);
+            }
             sBook.cover = sCover;
             sBook.cover_url = sBook.cover_url || sCover;
             sBook.cover_version = sBook.cover_version || null;
@@ -3871,10 +3890,16 @@
               existing.manifest_url = sBook.manifest_url || existing.manifest_url;
               existing.total_tracks = sBook.total_tracks || existing.total_tracks;
               existing.total_duration = sBook.total_duration || existing.total_duration;
+            } else if (sBook.status === 'finished') {
+              existing.has_manifest = false;
+              existing.manifest_url = null;
+              existing.chapters = [];
+              changed = true;
             }
             // Handle status changes (Preserve 'finished' status across server sync)
-            const isFin = getFinishedBookIds().has(existing.id) || existing.status === 'finished';
+            const isFin = getFinishedBookIds().has(existing.id) || existing.status === 'finished' || sBook.status === 'finished';
             if (isFin) {
+              markBookAsFinished(existing.id);
               if (existing.status !== 'finished') {
                 existing.status = 'finished';
                 changed = true;
@@ -4153,7 +4178,7 @@
           });
         }
       });
-      audio.addEventListener("ended", () => {
+      audio.addEventListener("ended", async () => {
         if (activeBook && window.AudioEngine?.playbackJournal) {
           window.AudioEngine.playbackJournal.recordEvent({
             bookId: activeBook.id,
@@ -4170,7 +4195,7 @@
           if (activeBook) {
             activeBook.status = "finished";
             markBookAsFinished(activeBook.id);
-            dbSave(activeBook);
+            await removeOfflineFiles(activeBook, true);
             updateFullPlayerFinishState();
             updateCounts();
             renderBooks();
@@ -4345,14 +4370,15 @@
           activeBook.status = willBeFin ? "finished" : "listening";
           if (willBeFin) {
             markBookAsFinished(activeBook.id);
+            await removeOfflineFiles(activeBook, true);
           } else {
             unmarkBookAsFinished(activeBook.id);
+            await dbSave(activeBook);
           }
-          await dbSave(activeBook);
           updateFullPlayerFinishState();
           updateCounts();
           renderBooks();
-          showToast(willBeFin ? `🎉 Marked "${activeBook.title}" as Finished!` : `Marked "${activeBook.title}" as In Progress.`);
+          showToast(willBeFin ? `🎉 Marked "${activeBook.title}" as Finished & cleared offline audio!` : `Marked "${activeBook.title}" as In Progress.`);
         };
       }
 
@@ -4372,17 +4398,18 @@
           target.status = willBeFin ? "finished" : "listening";
           if (willBeFin) {
             markBookAsFinished(target.id);
+            await removeOfflineFiles(target, true);
           } else {
             unmarkBookAsFinished(target.id);
+            await dbSave(target);
           }
-          await dbSave(target);
           if (activeBook && activeBook.id === target.id) {
             activeBook.status = target.status;
             updateFullPlayerFinishState();
           }
           updateCounts();
           renderBooks();
-          showToast(willBeFin ? `🎉 Marked "${target.title}" as Finished!` : `Marked "${target.title}" as In Progress.`);
+          showToast(willBeFin ? `🎉 Marked "${target.title}" as Finished & cleared offline audio!` : `Marked "${target.title}" as In Progress.`);
         };
       }
 
