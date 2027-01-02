@@ -37,6 +37,18 @@
       "manifest_url": "Deception%20Point/manifest.json"
     },
     {
+      "id": "fahrenheit-451",
+      "title": "Fahrenheit 451",
+      "author": "Audiobook",
+      "cover_url": "Fahrenheit%20451/cover.jpg",
+      "cover_version": "1798906323",
+      "total_tracks": 1,
+      "total_duration": 0.0,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": true,
+      "manifest_url": "Fahrenheit%20451/manifest.json"
+    },
+    {
       "id": "how-to-talk-to-anyone",
       "title": "How to Talk to Anyone",
       "author": "Audiobook",
@@ -97,6 +109,18 @@
       "manifest_url": "Sapiens%20A%20Brief%20History%20of%20Humankind/manifest.json"
     },
     {
+      "id": "slaughterhouse-five",
+      "title": "Slaughterhouse-Five",
+      "author": "Audiobook",
+      "cover_url": "Slaughterhouse-Five/cover.jpg",
+      "cover_version": "1798906322",
+      "total_tracks": 1,
+      "total_duration": 0.0,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": true,
+      "manifest_url": "Slaughterhouse-Five/manifest.json"
+    },
+    {
       "id": "the-appeal",
       "title": "THE APPEAL",
       "author": "Audiobook",
@@ -126,8 +150,8 @@
       "author": "Audiobook",
       "cover_url": "The%20Invisible%20Man%20%28Manoj%29/cover.jpg",
       "cover_version": "1798905366",
-      "total_tracks": 10,
-      "total_duration": 6584.8,
+      "total_tracks": 11,
+      "total_duration": 7934.2,
       "lastPlayedTimestamp": 0,
       "has_manifest": true,
       "manifest_url": "The%20Invisible%20Man%20%28Manoj%29/manifest.json"
