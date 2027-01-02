@@ -1,0 +1,18 @@
+{
+  "id": "slaughterhouse-five",
+  "title": "Slaughterhouse-Five",
+  "author": "Audiobook",
+  "cover_url": "Slaughterhouse-Five/cover.jpg",
+  "cover_version": "1798906322",
+  "total_tracks": 1,
+  "total_duration": 0.0,
+  "chapters": [
+    {
+      "index": 0,
+      "name": "Slaughterhouse: Five",
+      "file_size": 73924608,
+      "duration": 0.0,
+      "stream_url": "Slaughterhouse-Five/01%20-%20Slaughterhouse-Five.mp3"
+    }
+  ]
+}
