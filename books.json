@@ -133,6 +133,18 @@
       "manifest_url": "The%20Invisible%20Man/manifest.json"
     },
     {
+      "id": "the-invisible-man-manoj",
+      "title": "The Invisible Man (Manoj)",
+      "author": "Audiobook",
+      "cover_url": "The%20Invisible%20Man%20%28Manoj%29/cover.jpg",
+      "cover_version": "1798905208",
+      "total_tracks": 10,
+      "total_duration": 6584.8,
+      "lastPlayedTimestamp": 0,
+      "has_manifest": true,
+      "manifest_url": "The%20Invisible%20Man%20%28Manoj%29/manifest.json"
+    },
+    {
       "id": "the-power-of-your-subconscious-mind",
       "title": "The Power of Your Subconscious Mind",
       "author": "Audiobook",
